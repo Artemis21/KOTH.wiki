@@ -1,0 +1,1 @@
+KOTH is a set of python utilities for "King of the Hill" style coding challenges.
